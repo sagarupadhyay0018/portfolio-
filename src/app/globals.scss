@@ -1,4 +1,4 @@
-:root { --font-sans: 'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, sans-serif; --font-mono: 'Cascadia Code', 'SFMono-Regular', Consolas, monospace; --font-display: Impact, Haettenschweiler, 'Arial Narrow Bold', 'Arial Narrow', sans-serif; color-scheme: light; }
+:root { --font-sans: 'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, sans-serif; --font-mono: 'Cascadia Code', 'SFMono-Regular', Consolas, monospace; --font-display: 'Segoe UI', Arial, sans-serif; color-scheme: only light; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 24px; overflow-x: clip; }
 body { margin: 0; background: #090a0b; color: #f7fafb; font-family: var(--font-sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }

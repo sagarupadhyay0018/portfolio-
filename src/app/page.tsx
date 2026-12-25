@@ -2,6 +2,7 @@
 
 import { useEffect, useId, useRef, useState } from 'react';
 import styles from './page.module.scss';
+import sculpture from './sculpture.webp';
 
 const projects = [
   { name: 'ShoeSphere', category: 'Commerce / 3D experience', description: 'A product experience combining a 3D shoe viewer, product browsing, authentication and persistent cart state.', stack: 'React · Tailwind · Clerk', url: 'https://shoesphere0018.vercel.app/', mode: 'product' },
@@ -150,7 +151,7 @@ export default function Home() {
           <div className={styles.art} aria-hidden="true">
             <div className={styles.artGrid} />
             <div className={styles.orbit} /><div className={styles.orbitInner} />
-            <div className={styles.sculpture} />
+            <div className={styles.sculpture}><img src={sculpture.src} alt="" width={sculpture.width} height={sculpture.height} fetchPriority="high" /></div>
             <span className={styles.artTag}>FIG. 01 <b>/</b> CODE STAR</span>
             <span className={styles.artCross}>+</span>
             <span className={styles.artCoord}>28°36′ N<br />77°12′ E</span>
